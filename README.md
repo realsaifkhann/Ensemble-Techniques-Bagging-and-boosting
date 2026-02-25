@@ -99,8 +99,6 @@ Hard-to-predict samples receive **higher importance**.
 * AdaBoost
 * Gradient Boosting
 * XGBoost
-* LightGBM
-* CatBoost
 
 ---
 
